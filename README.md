@@ -13,6 +13,7 @@ Usage
 Feature
 
 - Different color for folder and app. Auto-detection of shortcut type.
+- Automatically trim " - Shortcut" wording. User not needed to manually removed the text and making it easier and look nicer.
 - Support dark and light mode and following windows settings.
 - Snappy performance using exe as background services.
 - Setting for different grid size.
